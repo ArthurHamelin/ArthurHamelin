@@ -27,7 +27,7 @@ Je cherche un poste ou une mission de chef de projet IT, de product owner ou de 
 <p>L'annuaire et l'organigramme de près de 40 000 collaborateurs d'Enedis. Je m'en suis occupé du recueil du besoin à la mise en production. L'outil est interne, l'image est donc un dessin.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/hamelinArthur/ecran-cnc"><img src="images/project-ecran-cnc.webp" alt="L'écran tactile pendant un usinage : avancement, temps restant et tracé." width="100%"></a>
+<a href="https://github.com/ArthurHamelin/ecran-cnc"><img src="images/project-ecran-cnc.webp" alt="L'écran tactile pendant un usinage : avancement, temps restant et tracé." width="100%"></a>
 <h3>Écran CNC</h3>
 <p>Un écran tactile qui guide mon père, étape par étape, pour usiner une pièce avec sa CNC. Application Rust sur Raspberry Pi, code public.</p>
 </td>
@@ -46,7 +46,7 @@ Je cherche un poste ou une mission de chef de projet IT, de product owner ou de 
 </tr>
 </table>
 
-Mon site raconte mon parcours en bateau, une escale par étape. [Son code est public](https://github.com/hamelinArthur/Portfolio), et [les autres projets y sont](https://arthurhamelin.fr/?utm_source=github&utm_medium=social&utm_campaign=profile#projects).
+Mon site raconte mon parcours en bateau, une escale par étape. [Son code est public](https://github.com/ArthurHamelin/Portfolio), et [les autres projets y sont](https://arthurhamelin.fr/?utm_source=github&utm_medium=social&utm_campaign=profile#projects).
 
 ## Mes outils
 

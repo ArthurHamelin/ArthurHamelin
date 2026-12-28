@@ -27,7 +27,7 @@ I am looking for a position or an assignment as an IT project manager, a product
 <p>The directory and organisation chart of nearly 40,000 Enedis employees. I looked after it from gathering the need to production. The tool is internal, so the picture is a drawing.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/hamelinArthur/ecran-cnc"><img src="images/project-ecran-cnc.webp" alt="The touch screen while machining: progress, time left and toolpath." width="100%"></a>
+<a href="https://github.com/ArthurHamelin/ecran-cnc"><img src="images/project-ecran-cnc.webp" alt="The touch screen while machining: progress, time left and toolpath." width="100%"></a>
 <h3>CNC screen</h3>
 <p>A touch screen that guides my father, step by step, through machining a part on his CNC. A Rust app on a Raspberry Pi, with public code.</p>
 </td>
@@ -46,7 +46,7 @@ I am looking for a position or an assignment as an IT project manager, a product
 </tr>
 </table>
 
-My site tells my career as a boat trip, one port of call per step. [Its code is public](https://github.com/hamelinArthur/Portfolio), and [the other projects are there](https://arthurhamelin.fr/en?utm_source=github&utm_medium=social&utm_campaign=profile#projects).
+My site tells my career as a boat trip, one port of call per step. [Its code is public](https://github.com/ArthurHamelin/Portfolio), and [the other projects are there](https://arthurhamelin.fr/en?utm_source=github&utm_medium=social&utm_campaign=profile#projects).
 
 ## My tools
 
